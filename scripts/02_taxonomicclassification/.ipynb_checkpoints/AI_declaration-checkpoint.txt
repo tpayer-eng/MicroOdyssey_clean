@@ -1,1 +1,2 @@
 parts of the code for this section were developed and debugged with the help of claude AI
+Nevertheless, generated code was reviewed (and if needed for understanding looked up) to ensure transparency
